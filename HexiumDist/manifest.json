@@ -1,0 +1,9 @@
+{
+    "name": "GetOffMyLawn",
+    "version_number": "0.3.4",
+    "website_url": "https://www.rossgilsonlabs.dev",
+    "description": "Server-side only, nothing for players to install. Active wards keep wild creatures and raids out, stop spawns inside, close doors left open and whisper the owner when someone walks in uninvited.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360"
+    ]
+}
